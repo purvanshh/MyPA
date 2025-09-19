@@ -61,11 +61,3 @@ To re-enable providers:
 3. Restore the API key fields in `frontend/components/APIKeyForm.tsx` and keys in `frontend/stores/APIKeyStore.ts`.
 
 If you want, I can create a small feature-flagged implementation so providers can be toggled without editing these files.
-
-## 🐛 Issues & Support
-
-If you encounter any issues or have questions, please [open an issue](https://github.com/senbo1/chat0/issues) on GitHub.
-
-## 💰 Buy me a coffee
-
-- [coff.ee/senbo](https://coff.ee/senbo)
